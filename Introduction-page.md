@@ -1,1 +1,4 @@
-Welcome to the Repo-12 wiki!
+# Engineering exploration
+## Project management
+### Need statement
+PET FEEDING BOT
