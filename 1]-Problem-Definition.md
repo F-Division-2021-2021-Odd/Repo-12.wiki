@@ -64,7 +64,7 @@ _Step 3: Prepare a list of design functions._
 | 5 | Alarm the owner once the stored food is nearly empty |
 
 ## Problem Definition Version 1.3 
-_Design a semi-automated 'Pet Feeding Bot' that is portable and user friendly. It should weigh 3kg of stored food and should dispense 3 times a day, each time dispensing 125gms.  It's dimension being 5 cubic feet, the machine should cost within Rs.4000. It's main function being, feeding the pet, it's lid should be fully automatic .The machine should have many alarms, them being; once before the food is dispensed, one after the bowl is empty and the last one id if the stored food is nearly empty._ 
+_Design a semi-automated 'Pet Feeding Bot' that is portable and user friendly. It should weigh 3kg of stored food and should dispense 3 times a day. every time it should dispense 125gms.  It's dimension being 5 cubic feet and the machine should cost within Rs.4000. It's main function being, feeding the pet, it's lid should be fully automatic .The machine should have many alarms, them being; once before the food is dispensed, one after the bowl is empty and the last one id if the stored food is nearly empty._ 
 
 ## Basic Survey and Requirements
                                      TABLE 5: Observation from a literature survey
