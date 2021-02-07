@@ -29,9 +29,10 @@ _Step 1: Prepare a list of design objectives._
 | 1 | Machine should be Semi-automatic |
 | 2 | Machine should be Portable |
 | 3 | Machine should be user friendly |
+| 4 | Machine should be hygienic |
 
 ## Problem Definition Version 1.1 
-_Design a semi-automated 'Pet Feeding Bot' that is portable and user friendly._
+_Design a semi-automated 'Pet Feeding Bot'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide, that will help people of every age to use. And most importantly, the machine should be hygienic._
 
 ## 1.3 Identifying Constraints 
 
