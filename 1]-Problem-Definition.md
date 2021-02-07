@@ -60,7 +60,7 @@ _Step 3: Prepare a list of design functions._
 | 1 | Should feed the Pet |
 | 2 | Lid of the dispenser must be automatic |
 | 3 | Beep once, before the food is dispensed |
-| 4 | Beep once after the processor is completed |
+| 4 | Beep once after the process is completed |
 | 5 | Alert the owner once the stored food is nearly empty |
 |6|Refil mechanism should be manual|
 
