@@ -58,13 +58,14 @@ _Step 3: Prepare a list of design functions._
 | Sl.No | Functions |
 |-------|-----------|
 | 1 | Should feed the Pet |
-| 2 | Lid of the container must be automatic |
-| 3 | Beep before the food is dispensed |
-| 4 | Beep once the food bowl is empty |
-| 5 | Alarm the owner once the stored food is nearly empty |
+| 2 | Lid of the dispenser must be automatic |
+| 3 | Beep once, before the food is dispensed |
+| 4 | Beep once after the processor is completed |
+| 5 | Alert the owner once the stored food is nearly empty |
+|6|Refil mechanism should be manual|
 
 ## Problem Definition Version 1.3 
-_Design a semi-automated 'Pet Feeding Bot' that is portable and user friendly. It should weigh 3kg of stored food and should dispense 3 times a day. every time it should dispense 125gms.  It's dimension being 5 cubic feet and the machine should cost within Rs.4000. It's main function being, feeding the pet, it's lid should be fully automatic .The machine should have many alarms, them being; once before the food is dispensed, one after the bowl is empty and the last one id if the stored food is nearly empty._ 
+Design a semi-automated 'Pet Feeding Bot' that is portable and user friendly. It should have container that stores 3kg of stored food and it should dispense 3 times a day. Each time it should dispense 125gms of food.  It's dimension being 5 cubic feet and the machine should cost within Rs.4000. It's main function being, feeding the pet, it's lid should be  automatic .The machine should have 4-5 alarms some of them is, before the food is dispensed, one after the bowl is empty and the last one is if the stored food is nearly empty. 
 
 ## Basic Survey and Requirements
                                      TABLE 5: Observation from a literature survey
