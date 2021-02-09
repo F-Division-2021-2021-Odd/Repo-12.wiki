@@ -49,8 +49,7 @@ _Step 2: Prepare a list of design Constraints_
 | 5 | Machine should dispense 125gms food each time |
 
 ## Problem Definition Version 1.2
-_Design a semi-automated 'Pet Feeding Bot'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide, that will help people of every age to use. And most importantly, the machine should be hygienic. It should have a container that can store 3kgs of food. The machine should dispense food 3 times in a day. The dimension of the machine is 5 cubic feet and the cost of the machine should not exceed Rs.4000.
-The amount of food dispensed every time should be 125gms.  _
+_Design a semi-automated 'Pet Feeding Bot'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide, that will help people of every age to use. And most importantly, the machine should be hygienic. It should have a container that can store 3kgs of food. The machine should dispense food 3 times in a day. The dimension of the machine is 5 cubic feet and the cost of the machine should not exceed Rs.4000. The amount of food dispensed every time should be 125gms._
 
  ## 1.4 Establish Functions 
 _Step 3: Prepare a list of design functions._
