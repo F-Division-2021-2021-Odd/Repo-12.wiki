@@ -60,14 +60,17 @@ _Step 3: Prepare a list of design functions._
 | Sl.No | Functions |
 |-------|-----------|
 | 1 | Should feed the Pet |
-| 2 | Lid of the dispenser must be automatic |
-| 3 | Beep once, before the food is dispensed |
-| 4 | Beep once after the process is completed |
-| 5 | Alert the owner once the stored food is nearly empty |
-|6|Refil mechanism should be manual|
+| 2 | Dispensing food |
+| 3 | Lid of the dispenser must be automatic |
+| 4 | Indicate the machine is ON\OFF |
+| 5 | Beep once, before the food is dispensed |
+| 6 | Beep once after the process is completed |
+| 7 | Alert the owner once the stored food is nearly empty |
+| 8 | Must have a refill option  |
 
 ## Problem Definition Version 1.3 
-Design a semi-automated 'Pet Feeding Bot' that is portable and user friendly. It should have container that stores 3kg of stored food and it should dispense 3 times a day. Each time it should dispense 125gms of food.  It's dimension being 5 cubic feet and the machine should cost within Rs.4000. It's main function being, feeding the pet, it's lid should be  automatic .The machine should have 4-5 alarms some of them is, before the food is dispensed, one after the bowl is empty and the last one is if the stored food is nearly empty. 
+_Design a semi-automated 'Pet Feeding Bot'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide, that will help people of every age to use. And most importantly, the machine should be hygienic. It should have a container that can store 3kgs of food. The machine should dispense food 3 times in a day. The dimension of the machine is 5 cubic feet and the cost of the machine should not exceed Rs.4000.
+The amount of food dispensed every time should be 125gms. Two of the most important functions are feeding the pet and dispensing food. The dispensing lid should be automatic. Machine should indicate if its ON\OFF. Indicating the pet owner about the process is important, so, the machine should beep once before the food starts dispensing and once after the food is dispensed. With the help of the sensor, the owner should be alerted when the storage reaches low storage level. And, lastly, for the the owner's convenience, there must refill option._
 
 ## Basic Survey and Requirements
                                      TABLE 5: Observation from a literature survey
